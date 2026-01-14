@@ -1,0 +1,2 @@
+pip install aamad
+aamad init --dest /path/to/your/project
